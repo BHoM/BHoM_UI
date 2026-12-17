@@ -36,13 +36,13 @@ namespace BH.oM.UI
         /**** Properties                                ****/
         /***************************************************/
 
-        public CallerUpdateCause Cause { get; set; } = CallerUpdateCause.Unknown;
+        public virtual CallerUpdateCause Cause { get; set; } = CallerUpdateCause.Unknown;
 
-        public ComponentUpdate ComponentUpdate { get; set; } = null;
+        public virtual ComponentUpdate ComponentUpdate { get; set; } = null;
 
-        public List<IParamUpdate> InputUpdates { get; set; } = new List<IParamUpdate>();
+        public virtual List<IParamUpdate> InputUpdates { get; set; } = new List<IParamUpdate>();
 
-        public List<IParamUpdate> OutputUpdates { get; set; } = new List<IParamUpdate>();
+        public virtual List<IParamUpdate> OutputUpdates { get; set; } = new List<IParamUpdate>();
 
         /***************************************************/
     }

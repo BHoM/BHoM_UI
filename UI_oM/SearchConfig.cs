@@ -36,9 +36,9 @@ namespace BH.oM.UI
         /**** Properties                                ****/
         /***************************************************/
 
-        public Type TypeConstraint { get; set; } = null;
+        public virtual Type TypeConstraint { get; set; } = null;
 
-        public bool IsReturnType { get; set; } = true;
+        public virtual bool IsReturnType { get; set; } = true;
 
         /***************************************************/
     }

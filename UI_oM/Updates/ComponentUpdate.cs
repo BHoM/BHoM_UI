@@ -38,7 +38,7 @@ namespace BH.oM.UI
 
         public override string Name { get; set; } = null;
 
-        public string Description { get; set; } = null;
+        public virtual string Description { get; set; } = null;
 
         /***************************************************/
     }
