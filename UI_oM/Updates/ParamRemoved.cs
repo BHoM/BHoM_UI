@@ -36,7 +36,7 @@ namespace BH.oM.UI
         /**** Properties                                ****/
         /***************************************************/
 
-        public ParamInfo Param { get; set; } = null;
+        public virtual ParamInfo Param { get; set; } = null;
 
         /***************************************************/
     }

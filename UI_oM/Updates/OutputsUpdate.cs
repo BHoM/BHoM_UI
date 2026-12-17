@@ -36,7 +36,7 @@ namespace BH.oM.UI
         /**** Properties                                ****/
         /***************************************************/
 
-        public List<IParamUpdate> ParamUpdates { get; set; } = new List<IParamUpdate>();
+        public virtual List<IParamUpdate> ParamUpdates { get; set; } = new List<IParamUpdate>();
 
         /***************************************************/
     }
