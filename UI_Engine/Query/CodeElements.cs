@@ -1,6 +1,6 @@
 /*
  * This file is part of the Buildings and Habitats object Model (BHoM)
- * Copyright (c) 2015 - 2026, the respective contributors. All rights reserved.
+ * Copyright (c) 2015 - 2027, the respective contributors. All rights reserved.
  *
  * Each contributor holds copyright over their respective contributions.
  * The project versioning (Git) records all such contribution source information.
@@ -45,7 +45,6 @@ namespace BH.Engine.UI
         /**** Public Methods              ****/
         /*************************************/
 
-        [PreviousVersion("10.0", "BH.Engine.UI.Query.CodeElements()")]
         [Description("Collect the code elements that can be used to create UI components from the loaded assemblies matching the filter.")]
         [Input("assemblyNameFilter", "Regular expression the name of the assembly defining the element must match for the element to be collected. If null or empty, all loaded assemblies are used.")]
         [Output("codeElements", "Code elements from the matching loaded assemblies that can be used in the UI to create components.")]
@@ -258,6 +257,7 @@ namespace BH.Engine.UI
         /*************************************/
     }
 }
+
 
 
 

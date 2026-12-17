@@ -1,6 +1,6 @@
 /*
  * This file is part of the Buildings and Habitats object Model (BHoM)
- * Copyright (c) 2015 - 2026, the respective contributors. All rights reserved.
+ * Copyright (c) 2015 - 2027, the respective contributors. All rights reserved.
  *
  * Each contributor holds copyright over their respective contributions.
  * The project versioning (Git) records all such contribution source information.
@@ -36,15 +36,16 @@ namespace BH.oM.UI
         /**** Properties                                ****/
         /***************************************************/
 
-        public List<Type> InputTypes { get; set; } = new List<Type>();
+        public virtual List<Type> InputTypes { get; set; } = new List<Type>();
 
-        public List<Type> OutputTypes { get; set; } = new List<Type>();
+        public virtual List<Type> OutputTypes { get; set; } = new List<Type>();
 
-        public object Content { get; set; } = "";
+        public virtual object Content { get; set; } = "";
 
         /***************************************************/
     }
 }
+
 
 
 
