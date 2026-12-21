@@ -1,6 +1,6 @@
 /*
  * This file is part of the Buildings and Habitats object Model (BHoM)
- * Copyright (c) 2015 - 2026, the respective contributors. All rights reserved.
+ * Copyright (c) 2015 - 2027, the respective contributors. All rights reserved.
  *
  * Each contributor holds copyright over their respective contributions.
  * The project versioning (Git) records all such contribution source information.
@@ -36,17 +36,18 @@ namespace BH.oM.UI
         /**** Properties                                ****/
         /***************************************************/
 
-        public CallerUpdateCause Cause { get; set; } = CallerUpdateCause.Unknown;
+        public virtual CallerUpdateCause Cause { get; set; } = CallerUpdateCause.Unknown;
 
-        public ComponentUpdate ComponentUpdate { get; set; } = null;
+        public virtual ComponentUpdate ComponentUpdate { get; set; } = null;
 
-        public List<IParamUpdate> InputUpdates { get; set; } = new List<IParamUpdate>();
+        public virtual List<IParamUpdate> InputUpdates { get; set; } = new List<IParamUpdate>();
 
-        public List<IParamUpdate> OutputUpdates { get; set; } = new List<IParamUpdate>();
+        public virtual List<IParamUpdate> OutputUpdates { get; set; } = new List<IParamUpdate>();
 
         /***************************************************/
     }
 }
+
 
 
 
